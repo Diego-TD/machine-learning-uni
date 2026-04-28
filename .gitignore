@@ -1,6 +1,10 @@
 simulated_annealing/plots
 .idea
 
+# Datasets descargados (re-generables desde el notebook)
+EXAM_1/KDDTrain+.txt
+EXAM_1/KDDTest+.txt
+
 # Created by .ignore support plugin (hsz.mobi)
 ### Python template
 # Byte-compiled / optimized / DLL files
